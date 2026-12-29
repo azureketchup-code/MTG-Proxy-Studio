@@ -80,5 +80,21 @@ For privacy questions, concerns or requests, contact:
 
 **azureketchup@gmail.com**
 
+**Artwork collection**
+
+When a user explicitly selects an image, the extension may transfer its image URL, originating webpage URL, associated hyperlink, available title or alternative text, and supported image data to the locally running Proxy Studio desktop application. Hovering alone does not transmit artwork.
+
+**Authentication and storage**
+
+The extension stores a local connection port and authentication token using Chrome's local extension storage. Access is restricted to trusted extension contexts. Users can remove their pairing credentials using the Forget button.
+
+**Custom sleeve integration**
+
+When an approved sleeve transfer is initiated, the extension temporarily holds the artwork and filename in memory and supplies them to the designated Dragon Shield or Printess image uploader. Temporary artwork is discarded following the handoff or expiration of the transfer session.
+
+**Website access**
+
+The extension accesses webpage elements necessary to display artwork collection controls and operate the supported SleeveCrafter integration. It does not maintain a general browsing history or transmit unrelated browsing activity to a publisher-operated server.
+
 Project repository:
 https://github.com/azureketchup-code/MTG-Proxy-Studio
